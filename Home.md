@@ -13,6 +13,10 @@ Have you ever bought anything off of a marketplace app or website and found that
 
 Using our intuitive and user-friendly UI, our fellow Wildcats will be well-equipped with another means of demonstrating caritas, veritas, and unitas.
 
-For students who are looking for textbooks, carpooling services, and furniture, this app would really come in handy. These assets are commonly needed in our community, but without an outlet whose purpose was to provide direct access to them, it can be difficult to acquire them.
+For students who are looking for textbooks, carpooling services, and furniture, this app would really come in handy. These assets are commonly needed in our community, but without an outlet whose purpose was to provide direct access to them, it can be difficult to acquire them. Goods and services are offered from the community through Nova Emporium, an app built by Villanovans for Villanovans.
 
-For example, students can buy books from the bookstore at full prices, or buy them off of other students who would like a chance to pawn them off for a fellow Villanovan in need. Furthermore, a common problem for rising seniors is the issue of finding furniture from reliable sources and from close-by. With Nova Emporium, students would have easy access to furniture from fellow students who live minutes away. Another common problem with students concerns ease of transportation. The carpooling services featured on Nova Emporium would provide access to 
+* Students can buy books from the bookstore at full prices, or buy them off of other students who would like a chance to pawn them off for a fellow Villanovan in need. 
+
+* A common problem for rising seniors is the issue of finding furniture from reliable sources and from close-by. With Nova Emporium, students would have easy access to furniture from fellow students who live minutes away. 
+
+* Another common problem for students concerns ease of transportation. Students who can't afford cars or flew to the area, live off campus, and are far from a train station would be given another option of carpooling with nearby students with cars.
