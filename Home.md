@@ -17,7 +17,7 @@ For students who are looking for textbooks, carpooling services, and furniture, 
 
 **Textbooks**
 
-* Students can buy books from the bookstore at full prices, or buy them off of other students who would like a chance to pawn them off for a fellow Villanovan in need. 
+* Students can buy books from the bookstore at full prices, or buy them off of other students who would like a chance to pawn them off for a fellow Villanovan in need. Many textbooks go unopened after a semester of use and we plan to end that. 
 
 **Furniture**
 
@@ -25,4 +25,4 @@ For students who are looking for textbooks, carpooling services, and furniture, 
 
 **Carpooling**
 
-* Another common problem for students concerns ease of transportation. Students who can't afford cars or flew to the area, live off campus, and are far from a train station would be given another option of carpooling with nearby students with cars.
+* Another common problem for students concerns ease of transportation. Students who can't afford cars or flew to the area, live off campus, and are far from a train station would be given another option of carpooling with nearby students with cars. For students who live in large apartment complexes or apartment communities this service may be the perfect solution. 
