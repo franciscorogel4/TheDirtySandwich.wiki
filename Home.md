@@ -12,3 +12,7 @@ Nova Emporium is an app that allows users to buy or sell furniture, textbooks, a
 Have you ever bought anything off of a marketplace app or website and found that the pick up was too far or from questionable sources? We hope to fix that problem by limiting the the marketplace to Villanova students. Most students live in the surrounding areas and our sense of community makes for reliable sources.
 
 Using our intuitive and user-friendly UI, our fellow Wildcats will be well-equipped with another means of demonstrating caritas, veritas, and unitas.
+
+For students who are looking for textbooks, carpooling services, and furniture, this app would really come in handy. These assets are commonly needed in our community, but without an outlet whose purpose was to provide direct access to them, it can be difficult to acquire them.
+
+For example, students can buy books from the bookstore at full prices, or buy them off of other students who would like a chance to pawn them off for a fellow Villanovan in need. Furthermore, a common problem for rising seniors is the issue of finding furniture from reliable sources and from close-by. With Nova Emporium, students would have easy access to furniture from fellow students who live minutes away. Another common problem with students concerns ease of transportation. The carpooling services featured on Nova Emporium would provide access to 
