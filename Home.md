@@ -15,12 +15,12 @@ Using our intuitive and user-friendly UI, our fellow Wildcats will be well-equip
 
 For students who are looking for textbooks, carpooling services, and furniture, this app would really come in handy. These assets are commonly needed in our community, but without an outlet whose purpose was to provide direct access to them, it can be difficult to acquire them. Goods and services are offered from the community through Nova Emporium, an app built by Villanovans for Villanovans.
 
-**Textbooks**
+**Textbooks**  
+![](https://image.flaticon.com/icons/svg/29/29302.svg)
 
 * Students can buy books from the bookstore at full prices, or buy them off of other students who would like a chance to pawn them off for a fellow Villanovan in need. Many textbooks go unopened after a semester of use and we plan to end that. 
 
 **Furniture**
-
 ![](http://www.iconsfind.com/wp-content/uploads/2013/11/20131104_527705e33df13.png)
 
 * A common problem for rising seniors is the issue of finding furniture from reliable sources and from close-by. With Nova Emporium, students would have easy access to furniture from fellow students who live minutes away. 
