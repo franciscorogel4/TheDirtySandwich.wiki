@@ -23,6 +23,7 @@ For students who are looking for textbooks, carpooling services, and furniture, 
 
 * A common problem for rising seniors is the issue of finding furniture from reliable sources and from close-by. With Nova Emporium, students would have easy access to furniture from fellow students who live minutes away. 
 
-**Carpooling**  ![](https://image.flaticon.com/icons/svg/67/67994.svg)
+**Carpooling**  
+![](https://image.flaticon.com/icons/svg/67/67994.svg)
 
 * Another common problem for students concerns ease of transportation. Students who can't afford cars or flew to the area, live off campus, and are far from a train station would be given another option of carpooling with nearby students with cars. For students who live in large apartment complexes or apartment communities this service may be the perfect solution. 
