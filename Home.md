@@ -5,4 +5,9 @@ Welcome to the TheDirtySandwich wiki!
 
 Nova Emporium is an app that allows users to buy or sell furniture, textbooks, and carpooling services to fellow Villanovans.
 
+
+
 * Why Nova Emporium?
+
+Have you ever bought anything off of a marketplace app or website and found that the pick up was too far or from questionable sources? We hope to fix that problem by limiting the the marketplace to Villanova students. Most students live in the surrounding areas and our sense of community makes for reliable sources.
+Using our intuitive and user-friendly UI, our Wildcats will be well-equipped with another way of demonstrating caritas, veritas, and unitas.
