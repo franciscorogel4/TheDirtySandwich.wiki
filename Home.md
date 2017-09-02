@@ -1,5 +1,10 @@
 Welcome to the TheDirtySandwich wiki!
 
+Team members:
+* Willem Beeson
+* Sam Cacela
+* Francisco Rogel
+
 ![](http://a.espncdn.com/i/teamlogos/ncaa/500/222.png?w=288)
 
 
