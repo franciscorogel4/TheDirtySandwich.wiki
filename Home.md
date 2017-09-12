@@ -31,3 +31,6 @@ How is Nova Emporium helpful?
 **Carpooling**  
 
 * Another common problem for students concerns ease of transportation. Students who can't afford cars or flew to the area, live off campus, and are far from a train station would be given another option of carpooling with nearby students with cars. For students who live in large apartment complexes or apartment communities this service may be the perfect solution. 
+
+Status Update 1:
+We've drawn out a storyboard for our app.
