@@ -46,4 +46,5 @@ Accompanying React Native is the Expo client, which is a mobile app that allows 
 Two weeks ago, we drew out a storyboard for our app. Since our first page is a simple splash screen, I figured it would be best to try to implement that first by getting an image printed to the screen, but could not get anything to show up on the Expo app (where App.js displays) besides an error screen. The first way I tried to implement this was using document.write(), but then I realized that this function had no document to write to. I’m guessing that this means I’ll have to create associated HTML documents (and CSS documents) so that things like that can display.
 
 Over the weekend, I’d like to explore this and at least get an image running on the app, so that we’ll have established the beginnings of the first page. I’ll update the group with any of my findings, and try to set this project up on GitHub so that version sharing can be done at the click of some buttons or the typing of a few commands. I’m looking forward to doing more through React Native and Expo!
+
 ----------------------------------------------------------------------------------------------------------------
