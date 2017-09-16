@@ -1,4 +1,4 @@
-Stutus Update: September 15th, 2017
+Status Update: September 15th, 2017
 
 This week is difficult to some up since we haven't really moved forward as far as programming is concerned. After one of our teammates, Willem, met with Dr.Kim they both concluded that taking an approach that works on IOS and Android would be the best idea. Dr. Kim suggested using PhoneGap and someone else in our class recommended using React Native. After some discussion the team concluded that using React Native would be the best approach for us. 
 
