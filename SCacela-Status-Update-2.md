@@ -1,5 +1,3 @@
-Sam Cacela -- Weekly Report 2:
-
 At first we tried using Android Studio to build our app. However, Dr. Kim suggested that we use the React Native framework instead, which will allow our app, which we’re calling NovaEmp (for Nova Emporium), to run on iOS in addition to android. I'm happy with this change because I do not own an android, and React Native has been easy to use since I set it up on my computer through terminal yesterday.
 
 Accompanying React Native is the Expo client, which is a mobile app that allows me to run NovaEmp on my phone. It works by scanning the QR-code that shows up on terminal when I enter the command “npm start” while in the NovaEmp directory. I played around with the initial code on App.js (the file for the app itself), got a feel for working with this setup, and appreciated how straightforward React Native and the Expo client seemed to be.
