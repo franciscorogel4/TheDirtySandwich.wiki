@@ -1,0 +1,9 @@
+Sam Cacela -- Weekly Report 2:
+
+At first we tried using Android Studio to build our app. However, Dr. Kim suggested that we use the React Native framework instead, which will allow our app, which we’re calling NovaEmp (for Nova Emporium), to run on iOS in addition to android. I'm happy with this change because I do not own an android, and React Native has been easy to use since I set it up on my computer through terminal yesterday.
+
+Accompanying React Native is the Expo client, which is a mobile app that allows me to run NovaEmp on my phone. It works by scanning the QR-code that shows up on terminal when I enter the command “npm start” while in the NovaEmp directory. I played around with the initial code on App.js (the file for the app itself), got a feel for working with this setup, and appreciated how straightforward React Native and the Expo client seemed to be.
+
+Two weeks ago, we drew out a storyboard for our app. Since our first page is a simple splash screen, I figured it would be best to try to implement that first by getting an image printed to the screen, but could not get anything to show up on the Expo app (where App.js displays) besides an error screen. The first way I tried to implement this was using document.write(), but then I realized that this function had no document to write to. I’m guessing that this means I’ll have to create associated HTML documents (and CSS documents) so that things like that can display.
+
+Over the weekend, I’d like to explore this and at least get an image running on the app, so that we’ll have established the beginnings of the first page. I’ll update the group with any of my findings, and try to set this project up on GitHub so that version sharing can be done at the click of some buttons or the typing of a few commands. I’m looking forward to doing more through React Native and Expo!
