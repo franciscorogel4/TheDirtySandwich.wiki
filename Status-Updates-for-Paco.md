@@ -8,3 +8,7 @@ As of yesterday (09/14) we made the decision to work with React Native so for th
 
 Aside from that, I have been working on familiarizing myself with git and gitflow. Gitflow is what we used at my internship so I think it is best to try to do the same for our senior projects. If we cannot seem to figure that out and work efficiently off it then we might result in simply adding feature branches to a master branch instead of having a master, release, development, feature, and fix branch. 
 
+___________________________________
+
+Status Update: September 15th, 2017
+
