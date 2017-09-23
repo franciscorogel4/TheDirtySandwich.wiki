@@ -8,6 +8,8 @@ Two weeks ago, we drew out a storyboard for our app. Since our first page is a s
 
 Over the weekend, I’d like to explore this and at least get an image running on the app, so that we’ll have established the beginnings of the first page. I’ll update the group with any of my findings, and try to set this project up on GitHub so that version sharing can be done at the click of some buttons or the typing of a few commands. I’m looking forward to doing more through React Native and Expo!
 
+----------------------------------------------------------------------------------------------------------------
+
 Status Update 9/22
 
 I ditched the idea of using HTML for this project in order to get an image to print to the screen for our splash screen, after learning that React Native only requires JS for app development. After reading the tutorial and getting a feel for React Native, I was able to get an image to print to my phone screen using the expo client.
