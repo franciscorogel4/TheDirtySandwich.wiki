@@ -10,5 +10,11 @@ Aside from that, I have been working on familiarizing myself with git and gitflo
 
 ___________________________________
 
-Status Update: September 15th, 2017
+Status Update: September 22nd, 2017
+
+Hello Again. This week to say the least has been a struggle. I am finding it difficult to learn what I want to learn in the time we have. Jumping from android to react native was a lot bigger of a leap that I though. For one, I spent an entire doing android. Also, my technical skills in regards to wed development have always been lack luster. Earlier this week, we dispersed the tasks and I was given the duty of setting up a login screen. We would like to have users login with a Villanova email or use Facebook authentication but I am struggling on even determining where to begin. Setting up the UI is so much more complicated that I thought. On android, you simply drag what you want and then add some code later. It just works. Something as small as debugging has given me an enormous problem (for future reference I will call this the red screen of death). 
+
+As for as completing my task, it's in the works and I hope to get it done by Wednesday. I am currently working on the UI and later today (09/22) hope to get the the backend started. In regards to the backend, I am clueless on where to even begin. I took databases last year but at the moment that whole idea of it is mind-breaking. I tried to get started and tried following tutorials for a credential screen but it's beyond me. I figured it would be best to take a step back and start with the react native tutorial on their website (https://facebook.github.io/react-native/docs/getting-started.html). I've been working through that tutorial and hope to get enough information out of it to understand the material presented to get the credential tutorials. 
+
+If I get further into the project today and feel it is note worthy I'll update this status update but for now this is what I got. 
 
