@@ -13,3 +13,15 @@ Status Update 9/22
 I ditched the idea of using HTML for this project in order to get an image to print to the screen for our splash screen, after learning that React Native only requires JS for app development. After reading the tutorial and getting a feel for React Native, I was able to get an image to print to my phone screen using the expo client.
 
 React Native does not involve the use of the JS I've come to know. It is a newer version of JS that includes what are known as ES6 or ES2015+ features.
+
+When we met this week, we decided to number the pages in our storyboard (wireframe), and diviid up the work by assigning certain wireframe pages (WFs) to each group member.
+
+Here is what each WF handles:
+
+WF1 - Splash Screen
+WF2 - Enter Credentials
+WF3 - Public Listings
+WF4 - Your Profile
+WF5 - Item Info
+WF6 - Your Favorites
+WF7 - Your Listings
