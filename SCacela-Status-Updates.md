@@ -36,7 +36,7 @@ This set of productions shows which page leads to which according to our wirefra
 * WF6 -> WF5
 * WF7 -> WF5
 
-Willem set out to make WF3, Paco set out to make WF4, and I set out to make WF5. We decided that it would be best for me to ditch the pursuit of making a splash screen for now because it is not essential, but the three WFs we are working on are critical to our app's functionality.
+Willem set out to make WF3, Paco set out to make WF4, and I set out to make WF5. We decided that it would be best for me to ditch the pursuit of making a splash screen (WF1) for now because it is not essential, but the three WFs we are working on are critical to our app's functionality.
 
 I've been reading the React Native website tutorials to try to implement a swipe mechanism for the Item Info page (with pictures you are able to swipe on from right to left, Tinder style), but it required an npm installment that did not work on my terminal. When I entered this command, the console complained about lacking other things necessary for the installment (including other installments, apparently).
 
