@@ -1,3 +1,5 @@
+Status Update 9/15
+
 At first we tried using Android Studio to build our app. However, after discussing the possibility of using alternatives (such as PhoneGap, as Dr. Kim had suggested to Willem, or the React Native framework), we decided to go forward using React Native instead. One major benefit of using React Native is that it will allow our app for Nova Emporium to run on iOS and android instead of only android. I'm happy with this change because I do not own an android, and my experience with React Native has been easy to set up and start using as I did so on my computer yesterday through terminal.
 
 Accompanying React Native is the Expo client, which is a mobile app that allows me to run our app, which we are calling NovaEmp, on my phone. It works by scanning the QR-code that shows up on terminal when I enter the command “npm start” while in the NovaEmp directory. I played around with the initial code on App.js (the file for the app itself), got a feel for working with this setup, and appreciated how straightforward React Native and the Expo client seemed to be.
@@ -5,3 +7,9 @@ Accompanying React Native is the Expo client, which is a mobile app that allows 
 Two weeks ago, we drew out a storyboard for our app. Since our first page is a simple splash screen, I figured it would be best to try to implement that first by getting an image printed to the screen, but could not get anything to show up on the Expo app (where App.js displays) besides an error screen. The first way I tried to implement this was using document.write(), but then I realized that this function had no document to write to. I’m guessing that this means I’ll have to create associated HTML documents (and CSS documents) so that things like that can display.
 
 Over the weekend, I’d like to explore this and at least get an image running on the app, so that we’ll have established the beginnings of the first page. I’ll update the group with any of my findings, and try to set this project up on GitHub so that version sharing can be done at the click of some buttons or the typing of a few commands. I’m looking forward to doing more through React Native and Expo!
+
+Status Update 9/22
+
+I ditched the idea of using HTML for this project in order to get an image to print to the screen for our splash screen, after learning that React Native only requires JS for app development. After reading the tutorial and getting a feel for React Native, I was able to get an image to print to my phone screen using the expo client.
+
+React Native does not involve the use of the JS I've come to know. It is a newer version of JS that includes what are known as ES6 or ES2015+ features.
