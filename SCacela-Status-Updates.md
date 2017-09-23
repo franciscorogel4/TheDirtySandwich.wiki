@@ -20,21 +20,21 @@ When we met this week, we decided to number the pages in our storyboard (which i
 
 Here is what each WF handles:
 
-WF1 - Splash Screen
-WF2 - Enter Credentials
-WF3 - Public Listings
-WF4 - Your Profile
-WF5 - Item Info
-WF6 - Your Favorites
-WF7 - Your Listings
+* WF1 - Splash Screen
+* WF2 - Enter Credentials
+* WF3 - Public Listings
+* WF4 - Your Profile
+* WF5 - Item Info
+* WF6 - Your Favorites
+* WF7 - Your Listings
 
 This set of productions shows which page leads to which according to our wireframe:
-WF1 -> WF2
-WF2 -> WF3
-WF3 -> WF4, WF5
-WF4 -> WF6, WF7
-WF6 -> WF5
-WF7 -> WF5
+* WF1 -> WF2
+* WF2 -> WF3
+* WF3 -> WF4, WF5
+* WF4 -> WF6, WF7
+* WF6 -> WF5
+* WF7 -> WF5
 
 Willem set out to make WF3, Paco set out to make WF4, and I set out to make WF5. We decided that it would be best for me to ditch the pursuit of making a splash screen for now because it is not essential, but the three WFs we are working on are critical to our app's functionality.
 
