@@ -25,3 +25,5 @@ WF4 - Your Profile
 WF5 - Item Info
 WF6 - Your Favorites
 WF7 - Your Listings
+
+Willem set out to make WF3, Paco set out to make WF4, and I set out to make WF5. We decided that it would be best for me to ditch the pursuit of making a splash screen for now because it is not essential, but the three WFs we are working on are critical to our app's functionality.
