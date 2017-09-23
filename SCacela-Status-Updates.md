@@ -27,3 +27,7 @@ WF6 - Your Favorites
 WF7 - Your Listings
 
 Willem set out to make WF3, Paco set out to make WF4, and I set out to make WF5. We decided that it would be best for me to ditch the pursuit of making a splash screen for now because it is not essential, but the three WFs we are working on are critical to our app's functionality.
+
+I've been reading the React Native website tutorials to try to implement a swipe mechanism for the Item Info page (with pictures you are able to swipe on from right to left, Tinder style), but it required an npm installment that did not work on my terminal. When I entered this command, the console complained about lacking other things necessary for the installment.
+
+So I turned to GitHub, and cloned several projects that included (what seemed like, at least) a basic implementation of a swipe gesture. When I tried "npm start" in the terminal whilst in each corresponding clone's directory, I got errors. I figured that maybe these folders were lacking some necessary contents for this command, so I copied the contents of my NovaEmp directory and placed certain default structures (including package.json) into the clone directories, and still managed to get errors.
