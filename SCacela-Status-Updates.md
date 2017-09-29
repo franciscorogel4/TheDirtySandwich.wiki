@@ -64,3 +64,5 @@ Wireframe 5 is the Item Info page, so it should show pictures of the item, along
 * Email
 * Phone (optional)
 * Location (city/town)
+
+Of course, this page will have to retrieve its values from a database where the information is stored. We are looking into using Firebase to do that. However, for the sake of visualizing and getting a feel for what some sample information might look like, I hardcoded entries for each of these fields.
