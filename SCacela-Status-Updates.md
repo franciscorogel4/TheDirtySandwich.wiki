@@ -43,3 +43,7 @@ I've been reading the React Native website tutorials to try to implement a swipe
 So I turned to GitHub, and cloned several projects that each included (what seemed like, at least) a basic implementation of a swipe gesture. I figured that working out of a template would be a smart way to go. However, when I entered "npm start" in the terminal whilst within each corresponding clone's directory, I got errors, so there was no way for me to experiment with the code like I wanted to. I figured that maybe these cloned folders were lacking some necessary contents for this command, so I copied the contents of my NovaEmp directory and placed certain default structures (including package.json) into the clone directories, hoping to successfully replace any missing contents, and still managed to get errors from using this command.
 
 I'm still determined to implement that swipe gesture for WF5. I'd like to look into a few more resources before I move on to implement something else.
+
+----------------------------------------------------------------------------------------------------------------
+
+Status Update 9/29
