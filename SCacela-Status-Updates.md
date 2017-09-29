@@ -67,8 +67,8 @@ Wireframe 5 is the Item Info page, so it should show pictures of the item, along
 
 Of course, this page will have to retrieve its values from a database where the information is stored. We are looking into using Firebase to do that. However, for the sake of visualizing and getting a feel for what some sample information might look like, I hardcoded entries for each of these fields.
 
-By the time of the first sprint (W 9/27), I had a simple app whose main screen was a mockup Wireframe 5, and included tabs at the bottom of the screen that linked to a Sign-Out page (which led back to the Sign-In page once the sign-out button was clicked).
+By the time of the first sprint (W 9/27), I had a simple app whose main screen was a mockup Wireframe 5, and included tabs at the bottom of the screen that linked to a Sign-Out page, which led back to the Sign-In page once the sign-out button was clicked. The Sign-In page will also require database-referencing. Right now, a user doesn't even need to enter any credentials to sign in; they can simply press the sign-in button and get away with it.
 
 After the first sprint, I cloned Willem's branch for Wireframe 3 (Listings page), put that folder in another folder along with another containing the Wireframe 5 app. The plan now is to combine the Wireframe 5 app with the Wireframe 3 app before we get any further.
 
-Since the Wireframe 5 app already contains a few of the features that NovaEmp will need (i.e. authentication, navigation, and Wireframe 5), I plan to include import statements within the Wireframe 5 app, in order to access the work for Wireframe 3. That is, we plan to make the Wireframe 5 app the new melting pot of our work.
+Since the Wireframe 5 app already contains a few of the features that NovaEmp will need (i.e. authentication, navigation, and Wireframe 5), I plan to include import statements within the Wireframe 5 app, in order to access the work for Wireframe 3. That is, the plan now is to make the Wireframe 5 app the new melting pot of our work.
