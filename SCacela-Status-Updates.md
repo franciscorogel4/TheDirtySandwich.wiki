@@ -66,3 +66,5 @@ Wireframe 5 is the Item Info page, so it should show pictures of the item, along
 * Location (city/town)
 
 Of course, this page will have to retrieve its values from a database where the information is stored. We are looking into using Firebase to do that. However, for the sake of visualizing and getting a feel for what some sample information might look like, I hardcoded entries for each of these fields.
+
+By the time of the first sprint, I had a simple app whose main screen was a mockup Wireframe 5, and included tabs at the bottom of the screen that linked to a Sign-Out page (which led back to the Sign-In page once the sign-out button was clicked).
