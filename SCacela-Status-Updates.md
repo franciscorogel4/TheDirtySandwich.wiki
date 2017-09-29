@@ -72,3 +72,5 @@ By the time of the first sprint (W 9/27), I had a simple app whose main screen w
 After the first sprint, I cloned Willem's branch for Wireframe 3 (Listings page), put that folder in another folder along with another containing the Wireframe 5 app. The plan now is to combine the Wireframe 5 app with the Wireframe 3 app before we get any further.
 
 Since the Wireframe 5 app already contains a few of the features that NovaEmp will need (i.e. authentication, navigation, and Wireframe 5), I plan to include import statements within the Wireframe 5 app, in order to access the work for Wireframe 3. That is, the plan now is to make the Wireframe 5 app the new melting pot of our work.
+
+Along the way, I've faced bouts of difficulty running my project for strange reasons. When I cloned it from the scacela-wf5 branch, I found that it couldn't run because it had an extra folder than it did when I pushed it to GitHub (which I solved by "rm"-ing it in terminal after seeing it mentioned in an error).  
