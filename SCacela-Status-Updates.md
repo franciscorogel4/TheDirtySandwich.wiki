@@ -55,3 +55,12 @@ We had initially designed Wireframe 5 to consist of a photo carousel (slideshow)
 I also downloaded XCode, so now I can run this app on a local iOS simulator instead of only being able to run it on iPhone.
 
 Other changes I made were fairly simple (although they took a bit to figure out, with the new ES6 version of JS), including providing a dark blue background color, removing unnecessary labels, and hardcoding some of Wireframe 5's components.
+
+Wireframe 5 is the Item Info page, so it should show pictures of the item, along with the following:
+
+* <title> by <seller>
+* Description
+* Price
+* Email
+* Phone (optional)
+* Location (city/town)
