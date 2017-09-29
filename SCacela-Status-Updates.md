@@ -58,7 +58,7 @@ Other changes I made were fairly simple (although they took a bit to figure out,
 
 Wireframe 5 is the Item Info page, so it should show pictures of the item, along with the following:
 
-* Title by Seller
+* <Title> by <Seller>
 * Description
 * Price
 * Email
