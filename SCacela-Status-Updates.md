@@ -47,3 +47,5 @@ I'm still determined to implement that swipe gesture for WF5. I'd like to look i
 ----------------------------------------------------------------------------------------------------------------
 
 Status Update 9/29
+
+After having had no success running any project cloned from GitHub, Willem shared a link to one project that he was able to run. It was an app that demonstrated Authentication Flow using React Navigation (https://github.com/spencercarli/react-navigation-auth-flow/tree/finished-code). I decided to clone this model and transform it into Wireframe 5, which I've been making good progress toward doing.
