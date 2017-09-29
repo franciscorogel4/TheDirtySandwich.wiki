@@ -51,3 +51,5 @@ Status Update 9/29
 After having had no success running any project cloned from GitHub, Willem shared a link to one project that he was able to run. It was an app that demonstrated Authentication Flow using React Navigation (https://github.com/spencercarli/react-navigation-auth-flow/tree/finished-code). I decided to clone this model and transform it into Wireframe 5, which I've been making good progress toward doing.
 
 We had initially designed Wireframe 5 to consist of a photo carousel (slideshow) at the top of the screen, showing pictures of the item of interest. To see the next picture, we wanted the user to have to swipe a finger from right to left, Tinder-rejection style. I have yet to implement this feature. Instead, I've made use of the <Card> tags present in the project to display the images in a vertical fashion. I chose to use front and back pictures of the "Discrete Mathematics with Ducks" book to set the mood.
+
+I also downloaded XCode, so now I can run this app on a local iOS simulator instead of only being able to run it on iPhone.
