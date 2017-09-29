@@ -73,4 +73,6 @@ After the first sprint, I cloned Willem's branch for Wireframe 3 (Listings page)
 
 Since the Wireframe 5 app already contains a few of the features that NovaEmp will need (i.e. authentication, navigation, and Wireframe 5), I plan to include import statements within the Wireframe 5 app, in order to access the work for Wireframe 3. That is, the plan now is to make the Wireframe 5 app the new melting pot of our work.
 
-Along the way, I've faced bouts of difficulty running my project for strange reasons. When I cloned it from the scacela-wf5 branch, I found that it couldn't run because it had an extra folder than it did when I pushed it to GitHub (which I solved by "rm"-ing it in terminal after seeing it mentioned in an error).  
+Along the way, I've faced bouts of difficulty running my project for strange reasons. When I cloned it from the scacela-wf5 branch, I found that it couldn't run because it had an extra folder than it did when I pushed it to GitHub (which I solved by "rm"-ing it in terminal after seeing it mentioned in an error).
+
+I was also getting an error I hadn't seen before that was associated with the tabBarIcon feature in router.js. I don't recall doing anything that could have caused this, so my guess is that wherever that feature comes from is having issues that I'll have to find a way around if I want to include FontAwesome icons on the bottom tab navigator.
