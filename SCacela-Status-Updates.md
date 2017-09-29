@@ -75,4 +75,8 @@ Since the Wireframe 5 app already contains a few of the features that NovaEmp wi
 
 Along the way, I've faced bouts of difficulty running my project for strange reasons. When I cloned it from the scacela-wf5 branch, I found that it couldn't run because it had an extra folder than it did when I pushed it to GitHub (which I solved by "rm"-ing it in terminal after seeing it mentioned in an error).
 
-I was also getting an error I hadn't seen before that was associated with the tabBarIcon feature in router.js. I don't recall doing anything that could have caused this, so my guess is that wherever that feature comes from is having issues that I'll have to find a way around if I want to include FontAwesome icons on the bottom tab navigator.
+I was also getting an error I hadn't seen before that was associated with the tabBarIcon feature in router.js, which prevented the Wireframe app from running. I solved this by commenting out tabBarIcon-inclusive code. I don't recall doing anything that could have caused this, so my guess is that wherever that feature comes from is having issues that I'll have to find a way around if I want to include FontAwesome icons on the bottom tab navigator.
+
+Before going any further and potentially screwing something up, I committed this new central folder (containing the folders for the Wireframe 3 and 5 apps) to GitHub, pushing it to our master branch since it already contains the basic pieces for authentication, navigation, and Wireframes 3 and 5.
+
+The Wireframe 5 app in this commit contains no import statements referencing the Wireframe 3 app yet; both apps should still work independently in this commit.
