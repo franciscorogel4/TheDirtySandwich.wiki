@@ -53,3 +53,5 @@ After having had no success running any project cloned from GitHub, Willem share
 We had initially designed Wireframe 5 to consist of a photo carousel (slideshow) at the top of the screen, showing pictures of the item of interest. To see the next picture, we wanted the user to have to swipe a finger from right to left, Tinder-rejection style. I have yet to implement this feature. Instead, I've made use of the <Card> tags present in the project to display the images in a vertical fashion. I chose to use front and back pictures of the "Discrete Mathematics with Ducks" book to set the mood.
 
 I also downloaded XCode, so now I can run this app on a local iOS simulator instead of only being able to run it on iPhone.
+
+Other changes I made were fairly simple (although they took a bit to figure out, with the new ES6 version of JS), including providing a dark blue background color, removing unnecessary labels, and hardcoding some of Wireframe 5's components.
