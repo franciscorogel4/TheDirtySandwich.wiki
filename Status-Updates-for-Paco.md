@@ -18,3 +18,12 @@ As for as completing my task, it's in the works and I hope to get it done by Wed
 
 If I get further into the project today and feel it is note worthy I'll update this status update but for now this is what I got. 
 
+___________________________________
+
+Status Update: September 29th, 2017
+
+For this week my goal was to get wireframe 2 done but I ran into many issues that slowed the development process down. Wireframe 2 was consists of the authentication page that would then lead to wireframe 3, the page with the listings. I had a UI template that I was able to make but ran into many issues with the process of navigating between pages. This was by far my biggest problem. And when I say biggest I mean biggest by a mile. It was as if the program just did not want to run and any progress I did make was a step back in another part of the code or something I did not understand. The most difficult part for me was the many different ways that navigation could be handled. In android you simply use an intent with the activity you want to open and that is all. In react native, the process is completely different and something that gave me hell. Just when I thought I found a good tutorial, I had issues with the navigation since one of the methods was deprecated. 
+
+Another problem I had was a "missing token" error on the simulator. This was frustrating because the line that the error was referencing was working before and had not given me problems. Another error that I ran into a lot was issues with wifi. For some reason the iPhone simulator was not working so I had to use my iPhone and this was problematic because in order for that to work the laptop and device needed to be connected to the same device. If you have spotty wifi well too bad. This is fine when you are at school and can simply walk to another building. However, when I am at home, driving to school at 2am is not something I see myself doing to get a project done. 
+
+But if there is something positive out of the week it is that Sam got the screen navigation working on his program. I wish there was better communication in the team so I could have known about this sooner and saved myself a ton of time but that's something for next time. As for now, I'll work off of what he has completed and build in the authentication off that. Before next Friday I really want to get this done and try to even get some user info in. 
