@@ -89,6 +89,8 @@ For some reason, a block of code associated with the tabBarIcon was preventing m
 
 After that, the WF5 project was working again. I tried pushing it again to the master branch, but for some reason was unable to with the commands I had used the last time I did. So I instead pushed this project (along with the WF3 project) onto a new branch called wf3-wf5.
 
+We also met as a group with Dr. Kim to discuss our progress.
+
 These are the steps I've listed for pushing in git, annotated according to my current understanding:
 
 PUSH TO REMOTE BRANCH:
