@@ -80,3 +80,11 @@ I was also getting an error I hadn't seen before that was associated with the ta
 Before going any further and potentially screwing something up, I committed this new central folder (containing the folders for the Wireframe 3 and 5 apps) to GitHub, pushing it to our master branch since it already contains the basic pieces for authentication, navigation, and Wireframes 3 and 5.
 
 The Wireframe 5 app in this commit contains no import statements referencing the Wireframe 3 app yet; both apps should still work independently in this commit.
+
+----------------------------------------------------------------------------------------------------------------
+
+Status Update 10/6
+
+For some reason, a block of code associated with the tabBarIcon was preventing my code from running - even though it ran normally with this code last week. So I commented out the code, at the cost of the fontAwesome icons on the bottom tab bar. It could there is an issue with the tabBarIcon component, which seems to be out of my hands.
+
+After that, the WF5 project was working again. I tried pushing it again to the master branch, but for some reason was unable to with the commands I had used the last time I did. So I instead pushed this project (along with the WF3 project) onto a new branch called wf3-wf5.
