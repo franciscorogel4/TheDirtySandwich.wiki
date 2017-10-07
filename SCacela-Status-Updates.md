@@ -91,7 +91,7 @@ After that, the WF5 project was working again. I tried pushing it again to the m
 
 These are the steps I've listed for pushing in git, annotated according to my current understanding:
 
-PUSH TO REMOTE BRANCH
+PUSH TO REMOTE BRANCH:
 * cd [into working directory]
 * git init								// initialize a git
 * git remote add origin https://github.com/franciscorogel4/TheDirtySandwich.git	 // set origin to your repo
@@ -103,7 +103,7 @@ PUSH TO REMOTE BRANCH
 * git push origin scacela-wf5		// push local branch to origin, onto a remote branch
 
 
-PUSH TO MASTER
+PUSH TO MASTER:
 * cd [into working directory]
 * git init
 * git remote add origin wf5 folder 
