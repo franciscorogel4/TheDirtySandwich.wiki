@@ -89,10 +89,10 @@ For some reason, a block of code associated with the tabBarIcon was preventing m
 
 After that, the WF5 project was working again. I tried pushing it again to the master branch, but for some reason was unable to with the commands I had used the last time I did. So I instead pushed this project (along with the WF3 project) onto a new branch called wf3-wf5.
 
-These are the steps I've listed for pushing in git:
+These are the steps I've listed for pushing in git, annotated according to my current understanding:
 
-* TO PUSH TO REMOTE BRANCH
-* cd <into working directory>
+PUSH TO REMOTE BRANCH
+* cd [into working directory]
 * git init								// initialize a git
 * git remote add origin https://github.com/franciscorogel4/TheDirtySandwich.git	 // set origin to your repo
 * git checkout -b scacela-wf5				// create a local branch named scacela-wf5
@@ -103,8 +103,8 @@ These are the steps I've listed for pushing in git:
 * git push origin scacela-wf5		// push local branch to origin, onto a remote branch
 
 
-* PUSH TO MASTER
-* cd <into working directory>
+PUSH TO MASTER
+* cd [into working directory]
 * git init
 * git remote add origin wf5 folder 
 * git checkout master
