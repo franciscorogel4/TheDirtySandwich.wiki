@@ -88,3 +88,27 @@ Status Update 10/6
 For some reason, a block of code associated with the tabBarIcon was preventing my code from running - even though it ran normally with this code last week. So I commented out the code, at the cost of the fontAwesome icons on the bottom tab bar. It could there is an issue with the tabBarIcon component, which seems to be out of my hands.
 
 After that, the WF5 project was working again. I tried pushing it again to the master branch, but for some reason was unable to with the commands I had used the last time I did. So I instead pushed this project (along with the WF3 project) onto a new branch called wf3-wf5.
+
+These are the steps I've listed for pushing in git:
+
+* TO PUSH TO REMOTE BRANCH
+* cd <into working directory>
+* git init								// initialize a git
+* git remote add origin https://github.com/franciscorogel4/TheDirtySandwich.git	 // set origin to your repo
+* git checkout -b scacela-wf5				// create a local branch named scacela-wf5
+* git fetch					// give local branch knowledge of repo’s data
+* git add	 (or git add -f * if any files are ignored)	// add everything to local branch
+* git commit -m "message"			// commit the files and write a message
+* git checkout scacela-wf5				// switch to local branch
+* git push origin scacela-wf5		// push local branch to origin, onto a remote branch
+
+
+* PUSH TO MASTER
+* cd <into working directory>
+* git init
+* git remote add origin wf5 folder 
+* git checkout master
+* git fetch
+* git add *
+* git commit -m "message"
+* git push origin master
