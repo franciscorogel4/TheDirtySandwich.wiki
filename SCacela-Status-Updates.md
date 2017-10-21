@@ -114,3 +114,9 @@ PUSH TO MASTER:
 * git add *
 * git commit -m "message"
 * git push origin master
+
+----------------------------------------------------------------------------------------------------------------
+
+Status Update 10/20
+
+For some reason, I could not get my cloned code to run (which was a problem for a while), so I cloned it again from GitHub and now have a working model again. The package manager takes a lot of time to start, so this trial and error process has been slow and tedious. I've been studying ways to create components, plan to implement a carousel component (slideshow) for wireframe 5.
