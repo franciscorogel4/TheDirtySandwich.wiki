@@ -120,3 +120,14 @@ PUSH TO MASTER:
 Status Update 10/20
 
 For some reason, I could not get my cloned code to run (which was a problem for a while), so I cloned it again from GitHub and now have a working model again. The package manager takes a lot of time to start, so this trial and error process has been slow and tedious. I've been studying ways to create components, plan to implement a carousel component (slideshow) for wireframe 5.
+
+Status Update 10/27
+
+I had a few goals for this week:
+
+1. Integrate wf3 and wf5 with one another
+2. Create a carousel image swiper
+
+This week was particularly busy for me, and none of the segments of time I allocated for this project provided me enough time to make any significant progress. I did some testing with my teammates to see how changing the information in Firebase changed our app each time I ran it. Sometimes, the JS bundle would repeatedly build and rebuild itself, preventing me from being able to see the app for a while before this stabilized (if it ever did). 
+
+Furthermore, when I tried to open my code at a later time (after a day or so), it would produce errors I have never seen before.
