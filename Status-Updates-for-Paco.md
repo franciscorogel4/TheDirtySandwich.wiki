@@ -45,3 +45,15 @@ Status Update: October 20, 2017
 This week, I began working on wireframe 4, the page with the users profile. We didn't really have much for it so I designed one and worked from there. The design wasn't anything too fancy, just a drawing on a post-it note that can act as a reference for now. The Page will have a picture of the user at the top, a short description that can be edited and at the very bottom we will display two navigation tabs that will link to a favorites page or a current listings page. If they do not have a picture, the icon will simply show their initials i.e. (FR). Also, I had issues with finding the correct information to display here. It would be unnecessary to include too many details for the sake of simply doing so. Realistically, the only information required would be their name, location, and contact info. It might be worth discussing with the team if this page is really necessary or if we should consider adding more to it so it can have more substance, or change the current layout.
 
 After creating the layout, I then worked on implementing the wireframe in react native. I had some minor issues with the layout of things since the margins were all relative to each other and I did not know how it would react with other phones since the densities would be different. When I tried to starting using user data, I started researching the process of querying info from the database. A lot of time was spent researching and watching google firebase videos since this is something that I am completely new to. The data is saved in a JSON file which is different than what we learned in databases last year. Lastly, I ran into this weird issue where every time I would change the name of the reference, a new "column" would be created with the same info. The only way to fix this was to manually deleted the data online, which was somewhat annoying but not the end of the world. 
+
+______________________________________________
+
+Status Update: October 28, 2017
+
+This week the goal was to finish the profile wireframe and then also figure out the routing issues that we have been having. The routing issues we've been having only occur sometimes which makes the debugging very difficult. We think it may have to do with firebase and the changes not being consistent.
+
+The goal for this upcoming week is: 
+
+. Have something with actual data and images
+. All routing issues figured out
+. An app closer to the MVP
