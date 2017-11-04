@@ -137,4 +137,6 @@ Furthermore, when I tried to open my code at a later time (after a day or so), i
 
 Status Update 11/3
 
-I have been trying to tackle the navigation aspect of our project. Although I can make the app open on a different page, I am having trouble making buttons move from page to page. I tried to do this without using the navigation component of react, but to no avail. So now I am implementing that. I have also rebuilt Wireframe 5 in order to have it better set up to pull data from Firebase. I started this by building it out of a copy of Wireframe 3, but will tailor it to the specs of Wireframe 5.
+I have been out to accomplish the goal of removing hardcoding from WF 5, so I have rebuilt Wireframe 5 in order to have it better set up to pull data from Firebase. I started this by building it out of a copy of Wireframe 3, but will tailor it to the specs of Wireframe 5.
+
+I have also been trying to tackle the navigation aspect of our project. Although I can make the app open on any page I want it to, I am having trouble making buttons on each move from page to page. I tried to do this without using the navigation component of react, but realized that the way most react users do this is by using navigation, so it seems to me that conforming to navigation is my best bet on moving past this hurdle as quickly as possible.
