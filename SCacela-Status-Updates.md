@@ -132,3 +132,9 @@ I had a few goals for this week:
 This week was particularly busy for me, and none of the segments of time I allocated for this project provided me enough time to make any significant progress. I did some testing with my teammates to see how changing the information in Firebase changed our app each time I ran it. Sometimes, the JS bundle would repeatedly build and rebuild itself, preventing me from being able to see the app for a while before this stabilized (if it ever did). I speculate that this could be because someone was editing the Firebase data while I was trying to open the app.
 
 Furthermore, when I tried to open my code at a later time (after a day or so), it would produce errors I have never seen before. This still happens, and it means I have to clone another version from GitHub, and that takes a while now that we have many files in our project versions. It also takes a long time for the react native packager to start (several minutes for each of these processes). All of this wait time has been a major source of frustration and a major impediment to my progress with the times I've tried to work on this.
+
+----------------------------------------------------------------------------------------------------------------
+
+Status Update 11/3
+
+I have been trying to tackle the navigation aspect of our project. Although I can make the app open on a different page, I am having trouble making buttons move from page to page. I tried to do this without using the navigation component of react, but to no avail. So now I am implementing that. I have also rebuilt Wireframe 5 in order to have it better set up to pull data from Firebase. I started this by building it out of a copy of Wireframe 3, but will tailor it to the specs of Wireframe 5.
