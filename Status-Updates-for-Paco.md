@@ -57,3 +57,13 @@ The goal for this upcoming week is:
 . Have something with actual data and images
 . All routing issues figured out
 . An app closer to the MVP
+
+______________________________________________
+
+Status Update: November 04, 2017
+
+This week was sprint week, making it one of the more stressful ones. Naturally, I (and the rest of the team) wanted to get a significant amount of work done so that we can demonstrate and demo but our timing was way off and we didn't get everything we wanted to get done. We were able to show off the new features like the authentication, search, and firebase utilization but not the "cooler" stuff we wanted to get to. It would have been nice to show a better user experience like navigation between screens and the favoriting of an item but I didn't get around to that. 
+
+Furthermore, the last two days I have been working on the navigation for the app and for some reason I am getting a "function not defined error" which doesn't make sense since it only appears for when I add two different routes to a screen. This problem doesn't occur when only one route exist, which can get frustrating since a page needs to lead to multiple screens in several wireframes. I have a feeling this issue is because of the binding of the functions but I am not 100% sure.
+
+For this next week, I would really like to start gaining speed and get an MVP more attainable. We obviously cannot do all this in one week but I think this week can be used as a momentum booster to start picking up speed. At the moment, our app is sort of on track but not where we need to be. To start reaching our goal, I am going to start making more progress with the profile page that contains the user information, along with their favorites and listings. This can only be done though once we gain a better understanding of how to use our database. At the moment everything is working via trial and error, which has proved to be very time consuming. 
