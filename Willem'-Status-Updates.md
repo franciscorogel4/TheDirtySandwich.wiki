@@ -2,6 +2,7 @@ This page was created on 10/4/2017
 
 Currently used libraries: 
 * react native elements
+* react navigation
 * firebase
 * Linked RCTCameraRoll library. See: https://facebook.github.io/react-native/docs/cameraroll.html for more details.
 
