@@ -141,3 +141,21 @@ I have been out to accomplish the goal of removing hardcoding from WF 5, so I ha
 
 I have also been trying to tackle the navigation aspect of our project. Although I can make the app open on any page I want it to, I am having trouble making buttons on each move from page to page. I tried to do this without using the navigation component of react, but realized that the way most react users do this is by using navigation, so it seems to me that conforming to navigation is my best bet on moving past this hurdle as quickly as possible.
 
+----------------------------------------------------------------------------------------------------------------
+
+Status Update 11/11
+
+Our team met a several times this week, and we got some of the most important things done to bring us closer to an MVP. Our newly completed user stories are as follows - the user can:
+
+- create a personal account
+- create a new listing that is pushed to Firebase
+- navigate between screens successfully
+
+Whereas before, our user could only:
+
+- only see listings that were present
+- filter their listings search using the search bar, or the tab navigation between books, tutoring, furniture, carpooling, and roommates
+- logout
+
+One of the biggest hurdles that we overcame was the organization of our code. Before, we had a Tab Navigator within our Stack Navigator, which made it so that we could not access the other screens in our Stack Navigator once we entered our Tab Navigator. It was an issue of encapsulation. After restructuring our code (The Stack Navigator is on the inside and the Tab Navigator is on the outside), we could much more easily navigate between screens - which cleared up a major roadblock for us.
+
