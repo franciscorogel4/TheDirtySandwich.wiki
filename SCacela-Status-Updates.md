@@ -145,7 +145,7 @@ I have also been trying to tackle the navigation aspect of our project. Although
 
 Status Update 11/11
 
-Our team met a several times this week, and we got some of the most important things done to bring us closer to an MVP. Our newly completed user stories are as follows - the user can:
+Our team met a several times this week, and we got some of the most important things done to bring us closer to an MVP. Some of our newly completed user stories are as follows - the user can:
 
 - create a personal account
 - create a new listing that is pushed to Firebase
@@ -159,3 +159,4 @@ Whereas before, our user could only:
 
 One of the biggest hurdles that we overcame was the organization of our code. Before, we had a Tab Navigator within our Stack Navigator, which made it so that we could not access the other screens in our Stack Navigator once we entered our Tab Navigator. It was an issue of encapsulation. After restructuring our code (The Stack Navigator is on the inside and the Tab Navigator is on the outside), we could much more easily navigate between screens - which cleared up a major roadblock for us.
 
+The process of restructuring our code called for me to restructure Wireframe 5 (the Listing Info page). The page is basic and rather skeletal in appearance, yet it does much of what it needs to. There is no hardcoding necessary for it anymore, since now an item object (a listing) can be passed from WF3 to WF5 (from the Listings page to the Listing Info page), where its attributes can be retrieved from WF5 and displayed onto the screen (its attributes come from Firebase).
