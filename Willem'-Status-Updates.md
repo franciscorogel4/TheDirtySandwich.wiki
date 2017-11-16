@@ -4,7 +4,6 @@ Currently used libraries:
 * react native elements
 * react navigation
 * firebase
-* react-native-fetch-blob
 * (Not yet done, don't quite understand it) Linked RCTCameraRoll library. See: https://facebook.github.io/react-native/docs/cameraroll.html for more details.
 
 # 10/4/2017
