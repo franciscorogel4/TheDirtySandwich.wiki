@@ -162,3 +162,9 @@ One of the biggest hurdles that we overcame involved the need to restructure our
 The process of restructuring our code called for me to restructure Wireframe 5 (the Listing Info page). Although the page is basic in appearance, it does much of what it needs to. Although I had started to model WF5 after WF3 (the Listings page), I decided to scrap that because that would include a lot of functionality that WF5 did not call for (e.g. a Tab Navigator, and the involvement of two screens instead of one). I then chose to build WF5 out of the Sign In screen, which was simpler and could be more easily tailored into WF5. 
 
 I used the SignIn button on this copy of the SignIn page (the template I used for WF5) to test whether I could pass an item object and its attributes to the screen (to WF5) upon navigating to it (fro WF3). There is no hardcoding necessary for it anymore, since now an item object (a listing) can be passed from WF3 to WF5 (from the Listings page to the Listing Info page), and its attributes can be retrieved from WF5 and displayed onto the screen (its attributes come from Firebase).
+
+----------------------------------------------------------------------------------------------------------------
+
+Status Update 11/18
+
+This week I implemented a Swiper component onto the Listing Info page. I had first watched a video on how to do this, and it was in Spanish. Luckily I understand Spanish. Unfortunately, this code did not completely work as the images themselves did not display, although three small circles indicating which image (of 3 images I was testing) was being shown were present. So I turned to another example online, on the npm website, and this one worked.
