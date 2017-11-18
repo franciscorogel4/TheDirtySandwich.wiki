@@ -168,3 +168,5 @@ I used the SignIn button on this copy of the SignIn page (the template I used fo
 Status Update 11/18
 
 This week I implemented a Swiper component onto the Listing Info page. I had first watched a video on how to do this, and it was in Spanish. Luckily I understand Spanish. Unfortunately, this code did not completely work as the images themselves did not display, although three small circles indicating which image (of 3 images I was testing) was being shown were present. So I turned to another example online, on the npm website, and this one worked.
+
+So Images can now be shown on the Listing Info page, Tinder style, so that the user swipes left or right to iterate through them. As of right now, the images are hardcoded (their local paths are written in), but we are working on being able to get them from Firebase, where they will be stored. I tries using code to retrieve an image from Firebase, but no such image displayed even though the correct url printed to the console when I used a console.log(). I also tried using the require function (for the source property of the <Image> tag), but I got an error saying that the module could not be resolved.
