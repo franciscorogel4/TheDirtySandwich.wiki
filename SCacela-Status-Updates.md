@@ -183,9 +183,9 @@ Pushed my changes to master branch. Changes included adding ListingInfo, SwipeSc
 
 In order to get the project working after cloning it, you must:
 
-npm install
-npm install react-native-elements
-npm install react-native-swiper
+* npm install
+* npm install react-native-elements
+* npm install react-native-swiper
 
-add node.modules to the project
-add fire.js to customComponents folder in the project
+* add node.modules to the project
+* add fire.js to customComponents folder in the project
