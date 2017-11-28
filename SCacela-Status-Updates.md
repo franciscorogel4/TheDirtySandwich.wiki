@@ -174,3 +174,18 @@ So images can now be shown on the Listing Info page, Tinder style, so that the u
 I am glad to have the Listing Info screen (WF5) displaying the information it should. I have also created a file dedicated to storing the colors used for our app, which now makes changing the scheme of our app as easy as changing a couple variable names instead of having to go on an African safari to change each hex value in all of our files. This should make it easier to develop a good aesthetic and a good UX.
 
 I have also added buttons to the Listing page items that will become the "Add to Favorites" buttons. When these buttons are pressed, they should add the listing of interest to a list of that user's favorite listings, which should be able to be seen from the profile page.
+
+----------------------------------------------------------------------------------------------------------------
+
+Status Update 11/28
+
+Pushed my changes to master branch. Changes included adding ListingInfo, SwipeScreen, ScreenColor, sliderImages (folder), and other mods.
+
+In order to get the project working after cloning it, you must:
+
+npm install
+npm install react-native-elements
+npm install react-native-swiper
+
+add node.modules to the project
+add fire.js to customComponents folder in the project
