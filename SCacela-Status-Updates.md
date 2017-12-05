@@ -190,6 +190,19 @@ In order to get the project working after cloning it, you must:
 * add node.modules to the project
 * add fire.js to customComponents folder in the project
 
+
+Pushed my changes to master branch. Changes included adding ListingInfo, SwipeScreen, ScreenColor, sliderImages (folder), and other mods.
+
+In order to get the project working after cloning it, you must:
+
+* npm install
+* npm install react-native-elements
+* npm install react-native-swiper
+
+* add node.modules to the project
+* add fire.js to customComponents folder in the project
+
+
 ----------------------------------------------------------------------------------------------------------------
 
 Status Update 12/1
@@ -207,13 +220,3 @@ Right before the presentation, I pulled Paco's branch to GitHub because he had m
 
 
 Pulled Paco's changes to master branch before presentation.
-Pushed my changes to master branch. Changes included adding ListingInfo, SwipeScreen, ScreenColor, sliderImages (folder), and other mods.
-
-In order to get the project working after cloning it, you must:
-
-* npm install
-* npm install react-native-elements
-* npm install react-native-swiper
-
-* add node.modules to the project
-* add fire.js to customComponents folder in the project
