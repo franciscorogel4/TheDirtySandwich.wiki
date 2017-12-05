@@ -189,3 +189,31 @@ In order to get the project working after cloning it, you must:
 
 * add node.modules to the project
 * add fire.js to customComponents folder in the project
+
+----------------------------------------------------------------------------------------------------------------
+
+Status Update 12/1
+
+I started developing Favorites functionality that works as follows:
+1. Press the empty star favicon on a Listing on the Listing page
+2. That listing is pushed to the "favorites" child node of the user "Paco" (hardcoded as "Paco" for now)
+3. The listing is retrieved onto a Favorites page (accessible through the Profile page).
+
+I would like for this functionality to also include the following features:
+A. The star favicon becomes filled upon being pressed
+B. Should also be able to "unfavorite" a listing (along with the star returning being empty). I had been trying to find a way to do this for hours, but all of the variations of removing that I have tried end up removing every favorite listing under that "favorites" child node in Firebase.
+
+Right before the presentation, I pulled Paco's branch to GitHub because he had made progress with Authentication that he wanted to show for the sprint. The latest version of our app now requires a user to be signed in (as opposed to using the app as "Guest" in order to access the Profile page. In my branch, I was working with an app whose structure made it possible for me to access the Profile page even as a "Guest". Since that is no longer possible in the master branch, my next step is to figure out how to tailor my changes to this updated app structure.
+
+
+Pulled Paco's changes to master branch before presentation.
+Pushed my changes to master branch. Changes included adding ListingInfo, SwipeScreen, ScreenColor, sliderImages (folder), and other mods.
+
+In order to get the project working after cloning it, you must:
+
+* npm install
+* npm install react-native-elements
+* npm install react-native-swiper
+
+* add node.modules to the project
+* add fire.js to customComponents folder in the project
