@@ -218,5 +218,4 @@ B. Should also be able to "unfavorite" a listing (along with the star returning 
 
 Right before the presentation, I pulled Paco's branch to GitHub because he had made progress with Authentication that he wanted to show for the sprint. The latest version of our app now requires a user to be signed in (as opposed to using the app as "Guest" in order to access the Profile page. In my branch, I was working with an app whose structure made it possible for me to access the Profile page even as a "Guest". Since that is no longer possible in the master branch, my next step is to figure out how to tailor my changes to this updated app structure.
 
-
-Pulled Paco's changes to master branch before presentation.
+We are close to having an MVP. our next steps are to finish that Favorites functionality, and to furnish the functionality that handles the user's listings. After that, it will be time to export our app.
