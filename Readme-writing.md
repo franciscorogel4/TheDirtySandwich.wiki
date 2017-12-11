@@ -1,4 +1,4 @@
-![(Nova Emporium)](https://github.com/franciscorogel4/TheDirtySandwich/blob/master/images/NovaEmporiumLogoCopy.png?raw=true)
+<img src="https://github.com/franciscorogel4/TheDirtySandwich/blob/master/images/NovaEmporiumLogoCopy.png?raw=true" width="250">
 
 # What is Nova Emporium?
 Team DirtySandwich proudly presents Nova Emporium: an online marketplace mobile app for iOS and Android that allows Villanova students to help other one another.
